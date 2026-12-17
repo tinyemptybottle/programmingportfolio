@@ -1,0 +1,40 @@
+class Car {
+  // Member Variables
+  color c;
+  float x, y, speed;
+
+  // Constructor
+  Car(float x, float y) {
+    c=color(random(255), random(255), random(255));
+    this.x=x;
+    this.y=y;
+    speed=random(-5, 5);
+  }
+
+  // Member Methods
+  void move() {
+    x = x + speed;
+    if (x > width) {
+      x = 0;
+    } else if (x < 0) {
+      x = width;
+    }
+  }
+
+
+  void display() {
+    fill(0);
+    rect(x+3, y-2, 7, 14);
+    fill(0);
+    rect(x+20,y-2,7,14);
+    fill(0,0,250);
+    ellipse(x+30,y+3,5,5);
+    fill(0,0,250);
+    ellipse(x+30,y+7,5,5);
+    fill(c);
+    rect(x, y, 30, 10);
+    fill(250);
+    rect(x+25,y,5,10);
+    
+  }
+}
