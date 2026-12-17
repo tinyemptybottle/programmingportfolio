@@ -1,0 +1,33 @@
+// Emily D'Costa | Sept 10 2026 | CarsRunnerApp
+Car gary;
+Car bob;
+Car car4;
+Car car5;
+Car harold;
+Car car6;
+
+void setup() {
+  size(200, 200);
+  gary=new Car(random(width), random(height));
+  bob=new Car(random(width), random(height));
+  car4=new Car(random(width), random(height));
+  car5=new Car(random(width), random(height));
+  harold=new Car(random(width), random(height));
+  car6=new Car(random(width), random(height));
+}
+
+void draw() {
+  background(#d3eff5);
+  gary.display();
+  gary.move();
+  bob.display();
+  bob.move();
+  car4.display();
+  car4.move();
+  car5.display();
+  car5.move();
+  harold.display();
+  harold.move();
+  car6.display();
+  car6.move();
+}
