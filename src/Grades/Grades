@@ -1,0 +1,71 @@
+// Emily D'Costa | Sept 3 2026 | Grades
+float grade;
+
+void setup() {
+  size(400, 200);
+  grade=0.0;
+  println(grade);
+}
+
+void draw() {
+  background(#000000);
+  text("GradeEval2026\nby Emily D'Costa",200,350);
+  line(20, 100, 380, 100);
+  //ellipse(mouseX, 100, 10, 10);
+  float maxWidth = 380;
+  float targetWidth = constrain(mouseX, 20, maxWidth);
+  rect(20, 95, targetWidth, 10);
+  grade = mouseX/100.0;
+  text(evaluateGrade(grade)+ grade, mouseX, 90);
+  if (mouseX <= 89) {
+    fill(#fc3003);
+  } else if (mouseX < 180) {
+    fill(#fc9803);
+  } else if (mouseX < 270) {
+    fill(#fce303);
+  } else {
+    fill(#56fc03);
+  }
+}  
+
+String evaluateGrade(float tempGrade) {
+  String e = "";
+  if (tempGrade >=3.51) {
+    e = "Grade is A: ";
+    //text("Grade is A: " + tempGrade, width/2, height/2);
+  } else if (grade>2.99) {
+    //println("Grade is A-: " + tempGrade);
+    e = "Grade is A-: ";
+  } else if (grade>2.83) {
+    //println("Grade is B+: " + tempGrade);
+    e = "Grade is B+: ";
+  } else if (grade>2.66) {
+    //println("Grade is B: " + tempGrade);
+    e = "Grade is B: ";
+  } else if (grade>2.49) {
+    //println("Grade is B-: " + tempGrade);
+    e = "Grade is B-: ";
+  } else if (grade>2.33) {
+    //println("Grade is C+: " + tempGrade);
+    e = "Grade is C+: ";
+  } else if (grade>2.16) {
+    //println("Grade is C: " + tempGrade);
+    e = "Grade is C: ";
+  } else if (grade>1.99) {
+    //println("Grade is C-: " + tempGrade);
+    e = "Grade is C-: ";
+  } else if (grade>1.65) {
+    //println("Grade is D+: " + tempGrade);
+    e = "Grade is D+: ";
+  } else if (grade>1.32) {
+    //println("Grade is D: " + tempGrade);
+    e = "Grade is D: ";
+  } else if (grade>0.99) {
+    //println("Grade is D-: " + grade);
+    e = "Grade is D-: ";
+  } else {
+    //println("Grade is F: " + tempGrade);
+    e = "Grade is F: ";
+  }
+  return e;
+}
