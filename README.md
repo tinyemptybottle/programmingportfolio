@@ -12,7 +12,7 @@ and what a user can do with it.]
 
 ## Current Status
 Working:
-- [A feature you have tested]
+- [A feature you have tested]https://github.com/tinyemptybottle/programmingportfolio/blob/main/README.md
 - [Another feature you have tested]
 
 Still in progress:
@@ -45,7 +45,7 @@ and actual result.]
 [Name the specific behavior you will build or fix next.]
 
 
-
+## ----------------------------------------------------------------------
 
 
 ## Group Programming Project: Dancing Man
